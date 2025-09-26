@@ -1,13 +1,26 @@
 {
     "manifest_version": 3,
-    "name": "React Chrome Extension",
+    "name": "Netflix IMDB Ratings",
     "version": "1.0.0",
-    "description": "A simple React app as a Chrome extension",
+    "description": "Show IMDB ratings for movies and shows on Netflix",
     "action": {
       "default_popup": "index.html"
     },
     "background": {
       "service_worker": "background.js"
     },
-    "permissions": []
+    "content_scripts": [
+      {
+        "matches": ["https://www.netflix.com/*"],
+        "js": ["config.js", "content.js"],
+        "css": ["content.css"]
+      }
+    ],
+    "permissions": [
+      "activeTab",
+      "storage"
+    ],
+    "host_permissions": [
+      "https://www.omdbapi.com/*"
+    ]
   }
