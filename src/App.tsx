@@ -49,8 +49,11 @@ function App() {
   return (
     <div className="app">
       <div className="header">
-        <h1 className="title">Netflix IMDB</h1>
-        <p className="subtitle">Show IMDB ratings on Netflix</p>
+        <div className="title-container">
+          <img src="logo.png" alt="CineScore" className="logo" />
+          <h1 className="title">CineScore</h1>
+        </div>
+        <p className="subtitle">Show IMDb ratings on Netflix shows and movies</p>
       </div>
       
       <div className="toggle-section">
@@ -62,7 +65,7 @@ function App() {
         <button 
           className={`toggle-button ${isEnabled ? 'enabled' : 'disabled'}`}
           onClick={handleToggle}
-          aria-label={`${isEnabled ? 'Disable' : 'Enable'} IMDB ratings`}
+          aria-label={`${isEnabled ? 'Disable' : 'Enable'} IMDb ratings`}
         >
           <div className="toggle-slider"></div>
         </button>
@@ -71,9 +74,15 @@ function App() {
       <div className="info">
         <p className="info-text">
           {isEnabled 
-            ? 'IMDB ratings will appear on Netflix movies and shows' 
-            : 'Click the toggle above to enable IMDB ratings'
+            ? 'IMDb ratings will appear on Netflix movies and shows' 
+            : 'Click the toggle above to enable IMDb ratings'
           }
+        </p>
+      </div>
+      
+      <div className="credit">
+        <p className="credit-text">
+          made by <a href="https://github.com/taahabz" target="_blank" rel="noopener noreferrer" className="credit-link">taahabz</a>
         </p>
       </div>
     </div>

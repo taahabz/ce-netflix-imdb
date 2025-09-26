@@ -1,4 +1,4 @@
-// Netflix IMDB Ratings Extension Configuration
+// CineScore Extension Configuration
 // 
 // IMPORTANT: You need to get your own OMDb API key to use this extension
 // 
@@ -15,7 +15,7 @@
 
 window.NETFLIX_IMDB_CONFIG = {
   // Replace 'YOUR_API_KEY_HERE' with your actual OMDb API key
-  OMDB_API_KEY: '76a5fbdd',
+  OMDB_API_KEY: 'XXXXXXX',
   
   // OMDb API base URL (you don't need to change this)
   OMDB_API_URL: 'https://www.omdbapi.com/',

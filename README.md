@@ -1,22 +1,25 @@
-# Netflix IMDB Ratings Chrome Extension
+# CineScore Chrome Extension
 
-A Chrome extension that displays IMDB ratings directly on Netflix movie and show popups. Get instant ratings from IMDB without leaving Netflix!
+A sleek Chrome extension that displays IMDb ratings directly on Netflix movie and show popups. Get instant ratings from IMDb without leaving Netflix!
 
 ## 🌟 Features
 
-- **Instant IMDB Ratings**: Shows IMDB ratings right in Netflix popups
-- **Beautiful Design**: Iconic yellow IMDB badge that matches Netflix's UI
+- **Instant IMDb Ratings**: Shows IMDb ratings right in Netflix popups
+- **Beautiful Design**: Iconic yellow IMDb badge that matches Netflix's UI perfectly
 - **Smart Placement**: Appears in the metadata line alongside year, duration, and HD badge
+- **Modern UI**: Clean, compact popup interface with smooth animations
 - **Toggle Control**: Easy on/off switch with persistent settings
 - **Popup-Only**: Only shows ratings in main movie/show popups, not in recommendations
 - **Caching**: Reduces API calls by caching ratings for better performance
 
 ## 📸 Screenshots
 
-The IMDB rating appears in the Netflix popup like this:
+The IMDb rating appears in the Netflix popup like this:
 ```
 2024  2h 23m  HD  [IMDb 6.7]
 ```
+
+CineScore popup interface shows a clean, modern design with your logo and toggle controls.
 
 ## 🚀 Setup
 
@@ -32,8 +35,8 @@ The IMDB rating appears in the Netflix popup like this:
 
 1. **Download this project**:
    ```bash
-   git clone https://github.com/yourusername/netflix-imdb-ratings.git
-   cd netflix-imdb-ratings
+   git clone https://github.com/taahabz/cinescore.git
+   cd cinescore
    npm install
    ```
 
@@ -55,7 +58,7 @@ The IMDB rating appears in the Netflix popup like this:
    - Enable "Developer mode" (top right)
    - Click "Load unpacked" → select the `build` folder
 
-5. **Enable the extension**: Click the extension icon and toggle it ON
+5. **Enable CineScore**: Click the extension icon and toggle it ON
 
 ## ⚙️ Configuration
 

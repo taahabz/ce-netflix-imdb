@@ -12,6 +12,10 @@ export default defineConfig({
           dest: '.',
         },
         {
+          src: 'public/logo.png',
+          dest: '.',
+        },
+        {
           src: 'public/config.js',
           dest: '.',
         },

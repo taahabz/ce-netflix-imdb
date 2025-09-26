@@ -1,10 +1,23 @@
 {
     "manifest_version": 3,
-    "name": "Netflix IMDB Ratings",
+    "name": "CineScore",
     "version": "1.0.0",
-    "description": "Show IMDB ratings for movies and shows on Netflix",
+    "description": "Show IMDb ratings on Netflix shows and movies",
     "action": {
-      "default_popup": "index.html"
+      "default_popup": "index.html",
+      "default_title": "CineScore",
+      "default_icon": {
+        "16": "logo.png",
+        "32": "logo.png",
+        "48": "logo.png",
+        "128": "logo.png"
+      }
+    },
+    "icons": {
+      "16": "logo.png",
+      "32": "logo.png",
+      "48": "logo.png",
+      "128": "logo.png"
     },
     "background": {
       "service_worker": "background.js"
